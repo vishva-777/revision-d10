@@ -1,0 +1,6 @@
+Security Group = firewall for EC2
+VPC = private network on AWS
+Inbound rules = who can access server
+Port 22 = SSH, Port 80 = HTTP, Port 443 = HTTPS, Port 8080 = Spring Boot
+chmod 400 key.pem = only owner can read
+ssh -i key.pem ubuntu@IP = connect to EC2
